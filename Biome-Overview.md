@@ -24,9 +24,9 @@ Dry Forest [Warm]
 A Forest with dull brown leaves, frequent dead trees, dirt & coarse dirt terrain, and occasional grass patches. Emeralds tend to spawn in this biome
 
 Green Swamp [Warm]
-![Green Swamp](https://i.imgur.com/eo6bOt6.png)
+![Green Swamp](https://i.imgur.com/5vSwViH.png)
 
-A Swamp with dull green grass, ferns, & dark green water. Emeralds tend to spawn in this biome
+A Swamp with dull green grass, ferns, dark green water, and occasional big mushrooms Emeralds tend to spawn in this biome
 
 Highlands [Warm]
 ![Highlands](https://i.imgur.com/JC2sNV2.png)
@@ -73,7 +73,22 @@ Shrubland [Warm]
 
 A plains like biome with occasional oak shrubs. Emeralds often spawn in this biome
 
+Springs [Warm]
+![Springs](https://i.imgur.com/zRraBKX.png)
+
+A Sortof Swampy biome (not really) that has large lakes & ponds with green water and occasional tall spruce trees. Inspired by that hot spring area in skyrim. Emeralds often spawn in this biome
+
 Taiga Plains [Cool]
 ![Taiga Plains](https://i.imgur.com/celcceZ.png)
 
 Flat Plains with dull grass, spruce shrubs, stone patches, & wolves. Diamonds tend to spawn more in this biome
+
+Tundra [Icy]
+![Tundra](https://i.imgur.com/Tn3ljU4.png)
+
+Plain-like biome with brownish/dead grass, gravel patches, spruce shrubs, and frequent ponds. Lapis tends to spawn in this biome
+
+Icy Tundra [Icy]
+![Icy Tundra](https://i.imgur.com/fIJ3M5X.png)
+
+Basically the tundra biome covered with snow, has less ponds, has patches of snow, icy, and gravel, occasionally has ice spikes, those cold skeletons spawn here too. Lapis tends to spawn in this biome
