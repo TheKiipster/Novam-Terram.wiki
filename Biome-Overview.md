@@ -3,15 +3,30 @@ Desert Biomes Contain More Gold
 Icy Biomes Contain More Lapis
 Warm Biomes Contain More Emerald
 
+Alps [Icy[] [5]
+![Alps](https://i.imgur.com/iCQWQw1.png)
+
+Snow Covered Mountainous Biome With Occasional Grass Patches Containing Tall Spruce Trees. Lapis Often Spawns In This Biome Along With Silverfish Stone
+
 Autumn Taiga [Cool] [7]
 ![Autumn Taiga](https://i.imgur.com/gFmqs89.png)
 
 A Taiga biome that contains Orange & Yellow Conifer Trees as well as Taller Spruce Trees & Orang-y Grass. Diamonds can also spawn a bit more in this biome
 
 Bog [Warm] [4]
-![Bog](https://i.imgur.com/Tws2Whf.png)
+![Bog](https://i.imgur.com/UfarKmT.png)
 
 A Swamp biome with dark brown water, brownish grass, dull green leaves, frequent clay deposits, & dead trees. Emeralds often spawn in this biome
+
+Cold Forest [Icy] [6]
+![Cold Forest](https://i.imgur.com/itad56b.png)
+
+Forest biome covered with snow & orangy grass. Lapis often spawns in this biome (Has Birch & Roofed Forest Variants)
+
+Cold Mega Taiga [Icy] [4]
+![Cold Mega Taiga](https://i.imgur.com/4BYDjo0.jpg)
+
+Mega Taiga biome covered with snow & orangy grass. Lapis often spawns in thsi biome (Has Mega Spruce Variant)
 
 Cliffs [Cool] [7]
 ![Cliffs](https://i.imgur.com/K8BZYhA.png)
@@ -24,7 +39,7 @@ Dense Shrubland [Warm] [2]
 A variant of the shrubland with a bit darker grass, spruce and birch shrubs are also frequent in this biome. Emeralds tend to spawn in this biome
 
 Dry Forest [Warm] [5]
-![Dry Forest](https://i.imgur.com/4mKjvst.png)
+![Dry Forest](https://i.imgur.com/JoSduij.jpg)
 
 A Forest with dull brown leaves, frequent dead trees, dirt & coarse dirt terrain, and occasional grass patches. Emeralds tend to spawn in this biome
 
@@ -48,10 +63,20 @@ Mega Autumn Taiga [Cool] [2]
 
 An Autumn Taiga with large spruce trees, large orange & yellow conifer trees, & frequent patches of coarse dirt & podzol. Diamonds tend to spawn more in this biome
 
+Mixed Forest [Warm] [6]
+![Mixed Forest](https://i.imgur.com/8e3dncX.png)
+
+A Forest biome with oak, spruce, & birch trees and whatever color grass that is. Emeralds often spawn in this biome (Contains a dense variant that occasionally spawns roofed trees along with many shrubs)
+
 Oak Forest [Warm] [8]
 ![Oak Forest](https://i.imgur.com/uDmOoKn.png)
 
 A Forest similar to the Birch Forest except only Oak Trees are found. Emeralds tend to spawn in this biome
+
+Pine Forest [Cool] [6]
+![Pine Forest](https://i.imgur.com/GKPnR3Z.jpg)
+
+A Forest With Shitty "Pine" Trees That Are Just Tall Spruces, has dark green grass and is overall an ugly biome that needs major work but I dont know how to fix it. Diamonds tend to spawn more in this biome. (Has snowy version)
 
 Pinelands [Warm] [4]
 ![Pinelands](https://i.imgur.com/OAA8Ocn.png)
